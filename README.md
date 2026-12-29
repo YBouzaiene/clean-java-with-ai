@@ -131,7 +131,7 @@ This is an unofficial course. Its topics follow a published book on programming 
 
 ## Author and license
 
-**Yassine Bouzaiene**, Graduate Engineer, École Nationale des Sciences de l'Informatique (ENSI).
+**Yassine Bouzaiene**, engineering student in an exchange programme between the University of Passau (Germany) and the École Nationale des Sciences de l'Informatique (ENSI, Tunisia).
 
 | What | License |
 |---|---|
