@@ -44,6 +44,11 @@ Finish with: safe to keep, or not yet, and the exact reason.
 
 `CLAUDE.md` guides the AI, but it does not force it. You still check the result.
 
+## Set up your own project
+
+- **Fast:** copy only [CLAUDE.md](CLAUDE.md) into your project, as in the quick start.
+- **For real projects:** use the template with rules, skills and ticket forms. The [setup guide](project-setup/README.md) takes about 10 minutes.
+
 ## Before and after
 
 From [lesson 3](slides/03-clear-variables.pdf).
@@ -135,5 +140,5 @@ This is an unofficial course. Its topics follow a published book on programming 
 
 | What | License |
 |---|---|
-| Slides and prompts | [CC BY 4.0](LICENSE-CC-BY-4.0): share and adapt them, and give credit |
-| Code examples and `CLAUDE.md` | [MIT](LICENSE) |
+| Slides, prompts and the setup guide | [CC BY 4.0](LICENSE-CC-BY-4.0): share and adapt them, and give credit |
+| Code examples, `CLAUDE.md` and the project template | [MIT](LICENSE) |
