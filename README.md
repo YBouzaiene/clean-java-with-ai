@@ -7,7 +7,7 @@ The slides carry the course title: Bad Code, Better Engineer.
 ![Java](https://img.shields.io/badge/language-Java-orange?style=flat-square)
 [![License: CC BY 4.0 and MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%7C%20MIT-blue?style=flat-square)](#author-and-license)
 
-**[Slides](#the-12-lessons)** · **[Prompts](prompts/README.md)** · **[CLAUDE.md](CLAUDE.md)**
+**[Slides](#the-12-lessons)** · **[Prompts](prompts/README.md)** · **[CLAUDE.md](CLAUDE.md)** · **[Project setup](#set-up-your-own-project)**
 
 AI now writes code faster than anyone can type, and that includes bad code. This course shows you how to recognise bad code, ask clearly, check what the AI writes, and stay responsible for the result.
 
@@ -46,8 +46,19 @@ Finish with: safe to keep, or not yet, and the exact reason.
 
 ## Set up your own project
 
-- **Fast:** copy only [CLAUDE.md](CLAUDE.md) into your project, as in the quick start.
-- **For real projects:** use the template with rules, skills and ticket forms. The [setup guide](project-setup/README.md) takes about 10 minutes.
+Good code with AI needs more than good prompts: the project itself has to tell the AI what to do and how to check it. The [setup guide](project-setup/README.md) shows how in 5 steps and 8 working habits.
+
+It comes with a [template](project-setup/template/) you can copy into a new Java project:
+
+| In the template | What it does for you |
+|---|---|
+| `CLAUDE.md` and the Java rules | tell the AI your commands, your way of working and the 87 course rules |
+| `/ready` | interviews you until a task is clear, before any code |
+| `/done` | checks your change against a checklist, with real output |
+| Ticket and pull request forms | keep every task and review complete |
+| `settings.json` | asks before `git push` and blocks reading secret files |
+
+In a hurry? Copy only [CLAUDE.md](CLAUDE.md), as in the quick start.
 
 ## Before and after
 
