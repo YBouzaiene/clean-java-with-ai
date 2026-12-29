@@ -127,7 +127,7 @@ People who know basic Java and want to work well with AI. Some examples need a r
 
 ## Credits
 
-This is an unofficial course. Its topics follow a published book on programming practices. The book and its author are credited in the references at the end of every lesson. This course is not affiliated with or endorsed by them. The explanations, code examples and prompts are original and were created with the help of AI. The author of this course is responsible for the content.
+This is an unofficial course. Its topics follow a published book on programming practices. This course is not affiliated with or endorsed by its author or publisher. The explanations, code examples and prompts are original and were created with the help of AI. The author of this course is responsible for the content.
 
 ## Author and license
 
