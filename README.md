@@ -3,6 +3,7 @@
 **Learn to write clean, reliable Java together with AI, and stay the engineer.**
 
 ![Java](https://img.shields.io/badge/language-Java-orange?style=flat-square)
+[![License: CC BY 4.0 and MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%7C%20MIT-blue?style=flat-square)](#author-and-license)
 
 **[Slides](#the-12-lessons)** · **[Prompts](prompts/README.md)** · **[CLAUDE.md](CLAUDE.md)**
 
@@ -134,4 +135,7 @@ If you like these lessons, read the book. It is the source of the idea.
 
 **Yassine Bouzaiene**, Graduate Engineer, École Nationale des Sciences de l'Informatique (ENSI).
 
-License: not chosen yet.
+| What | License |
+|---|---|
+| Slides and prompts | [CC BY 4.0](LICENSE-CC-BY-4.0): share and adapt them, and give credit |
+| Code examples and `CLAUDE.md` | [MIT](LICENSE) |
