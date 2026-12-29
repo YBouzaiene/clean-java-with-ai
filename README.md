@@ -11,8 +11,6 @@ AI now writes code faster than anyone can type, and that includes bad code. This
 
 12 lessons · 360 slides · 47 exercises · 39 prompts
 
-> Unofficial course, inspired by Karl Beecher's *Bad Programming Practices 101*. See [Credits](#credits).
-
 ## Quick start
 
 **1. Copy the rules.** Put [CLAUDE.md](CLAUDE.md) into the main folder of your Java project. If you already have one, add these rules to it. Then add your own build and test commands, for example:
@@ -127,9 +125,7 @@ People who know basic Java and want to work well with AI. Some examples need a r
 
 ## Credits
 
-This is an **unofficial** course, inspired by *Bad Programming Practices 101* by Karl Beecher (2nd ed., Apress, 2026). It is **not affiliated with or endorsed by** the author or the publisher. The explanations, code examples and prompts here are original.
-
-If you like these lessons, read the book. It is the source of the idea.
+This is an unofficial course. Its topics follow a published book on programming practices. The book and its author are credited in the references at the end of every lesson. This course is not affiliated with or endorsed by them. The explanations, code examples and prompts are original and were created with the help of AI. The author of this course is responsible for the content.
 
 ## Author and license
 

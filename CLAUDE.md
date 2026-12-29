@@ -1,17 +1,17 @@
 # Java engineering rules
 
 These rules apply to all Java code in this repository.
-Source: the good practices taught in *Bad Programming Practices 101* (K. Beecher, 2nd ed., 2026), chapters 1 to 12, in our own words. Unofficial.
+Rules from the 12 lessons of this course. Sources are listed in the slides.
 
 Code is written for people first. If this project already has a convention, follow it: consistency matters more than any single style rule.
 
-## 1. Learning and tools (chapter 1)
+## 1. Learning and tools (lesson 1)
 
 - Explain the code you generate so that I can explain it and change it later.
 - When you reuse a known solution, say why it works. Never paste code without understanding it.
 - Do not propose a new language version, library or tool because it is newer or popular. Propose it only if the current one is really unsuitable.
 
-## 2. Layout and structure (chapter 2)
+## 2. Layout and structure (lesson 2)
 
 - Indent every nested block by one level. Indentation must show the real nesting, above all for an `if` without braces.
 - Use one spacing style everywhere. Never mix tabs and spaces.
@@ -20,7 +20,7 @@ Code is written for people first. If this project already has a convention, foll
 - When you change behaviour, update the comment and the Javadoc in the same change.
 - Build programs from sequences, decisions, loops and methods. Never write the same code twice: extract a method.
 
-## 3. Variables (chapter 3)
+## 3. Variables (lesson 3)
 
 - Names carry meaning. No single letters, except an index in a short loop. No removed vowels, no names after the type (`string`, `flag`), no vague names (`data`, `count`).
 - Use only common abbreviations (`num`, `url`), and use them consistently.
@@ -33,7 +33,7 @@ Code is written for people first. If this project already has a convention, foll
 - Check a value that may be `null` before you use it. Return an empty string, an empty collection or `Optional` instead of `null`.
 - If a method must return `null`, say so in its Javadoc.
 
-## 4. Conditionals (chapter 4)
+## 4. Conditionals (lesson 4)
 
 - For every `if`, consider the `else`. Handle the case where the condition is false, or be sure that doing nothing is right.
 - Do not assume that things go well: files can be missing, unreadable or empty.
@@ -43,7 +43,7 @@ Code is written for people first. If this project already has a convention, foll
 - Write conditions positively. Avoid double negatives; use De Morgan's laws to simplify them.
 - Ranges have no gaps and no overlaps. Test the most restrictive condition first, or write both limits.
 
-## 5. Loops (chapter 5)
+## 5. Loops (lesson 5)
 
 - Collection: for-each. Known range: `for`. Unknown number of rounds: `while` or `do-while`.
 - Read large files piece by piece, not completely into memory.
@@ -54,7 +54,7 @@ Code is written for people first. If this project already has a convention, foll
 - A loop fits on one screen and is nested three or four levels at most. Move its steps into methods.
 - Use a stream when it is simpler to read than the loop.
 
-## 6. Methods (chapter 6)
+## 6. Methods (lesson 6)
 
 - One method does one task. Combine small methods for bigger tasks; do not add "what to do" flags.
 - The name says everything the method does. No hidden side effects.
@@ -63,7 +63,7 @@ Code is written for people first. If this project already has a convention, foll
 - Check parameters before use: `null`, valid range, expected format, file readable.
 - Do not change a parameter if the caller does not expect it. Return a new value instead of using output parameters.
 
-## 7. Error handling (chapter 7)
+## 7. Error handling (lesson 7)
 
 - Expect errors. Give every `switch` a `default` for unexpected values.
 - Use `assert` only for things that must never happen. Never change state inside an `assert`, and never use it as the only error handling.
@@ -74,7 +74,7 @@ Code is written for people first. If this project already has a convention, foll
 - Tell the user in plain words what happened and what to do. Write the technical details to the log.
 - Always release files, connections and other resources, also after an error: use try-with-resources.
 
-## 8. Modules (chapter 8)
+## 8. Modules (lesson 8)
 
 - Import classes by name, not with a wildcard. Sort imports, and group them by top-level package.
 - High cohesion: each module has one well-defined task.
@@ -85,7 +85,7 @@ Code is written for people first. If this project already has a convention, foll
 - No hidden shared data between modules. A singleton with state is a global variable.
 - Keep public interfaces small. Document what they do, accept and return, their exceptions and their side effects.
 
-## 9. Classes and objects (chapter 9)
+## 9. Classes and objects (lesson 9)
 
 - A class represents one clear concept and is responsible for its own data and decisions.
 - Put a rule into the class that owns the data. Tell objects what to do; do not take their data and decide for them.
@@ -96,7 +96,7 @@ Code is written for people first. If this project already has a convention, foll
 - Use inheritance only for a real "is a" relationship, never just to reuse code. Share behaviour through interfaces, with `default` methods where useful.
 - Keep inheritance shallow, three or four levels at most.
 
-## 10. Testing (chapter 10)
+## 10. Testing (lesson 10)
 
 - A test must be able to fail. Test every different behaviour, not only one easy value.
 - Choose one value per group of equal behaviour, plus the values at the boundaries, valid and invalid.
@@ -107,7 +107,7 @@ Code is written for people first. If this project already has a convention, foll
 - After writing tests, suggest unexpected but legal inputs that the author of the code might miss.
 - Code that is hard to test needs a better design.
 
-## 11. Debugging (chapter 11)
+## 11. Debugging (lesson 11)
 
 - Collect clues and reproduce the error before you change code.
 - State a hypothesis that is testable, simple and based on observations. Change it or drop it when a fact contradicts it.
@@ -118,7 +118,7 @@ Code is written for people first. If this project already has a convention, foll
 - An error that we cannot reproduce still exists. Record it.
 - Fix the cause, not the symptom. If only the symptom can be fixed, for example in a third-party library, say so.
 
-## 12. Working with AI (chapter 12)
+## 12. Working with AI (lesson 12)
 
 - If a request can be read in more than one way, ask. Never guess silently; list the assumptions you make.
 - Use only classes and methods that exist in this project, in the JDK or in declared libraries. Check them; never invent one.
