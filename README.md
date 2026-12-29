@@ -1,4 +1,6 @@
-# Bad Code, Better Engineer
+# Clean Java with AI
+
+The slides carry the course title: Bad Code, Better Engineer.
 
 **Learn to write clean, reliable Java together with AI, and stay the engineer.**
 
